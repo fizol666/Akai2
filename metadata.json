@@ -1,0 +1,6 @@
+{
+  "name": "MPK Studio — Program muzyczny dla Akai MPK Mini Mk3",
+  "description": "Przeglądarkowa stacja robocza DAW z pełną obsługą Web MIDI dla Akai MPK Mini Mk3: syntezator polifoniczny, 16 padów perkusyjnych, sekwencer krokowy, arpeggiator, mikser i eksport WAV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
